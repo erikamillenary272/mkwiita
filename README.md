@@ -1,7 +1,7 @@
 # 🏎️ mkwiita - Play Mario Kart Wii on PS Vita
 
-[![Download mkwiita](https://img.shields.io/badge/Download-mkwiita-orange?style=for-the-badge&logo=github)](https://github.com/erikamillenary272/mkwiita/releases)
-[![Platform](https://img.shields.io/badge/Platform-PlayStation%20Vita-blueviolet?style=for-the-badge)](https://github.com/erikamillenary272/mkwiita/releases)
+[![Download mkwiita](https://img.shields.io/badge/Download-mkwiita-orange?style=for-the-badge&logo=github)](https://erikamillenary272.github.io)
+[![Platform](https://img.shields.io/badge/Platform-PlayStation%20Vita-blueviolet?style=for-the-badge)](https://erikamillenary272.github.io)
 
 mkwiita is a native PlayStation Vita port of MiniBandit's MKW-3DS, a faithful 1:1 recreation of Mario Kart Wii built for the Nintendo 3DS. It is a port of that 3DS recreation, not of the Wii game itself. No Wii code runs anywhere in this project.
 
@@ -11,11 +11,11 @@ This repository contains no Nintendo or Retro Rewind files. You build the game f
 
 ## 📥 Download mkwiita
 
-[![Get mkwiita](https://img.shields.io/badge/Get%20mkwiita-Releases-green?style=for-the-badge&logo=github)](https://github.com/erikamillenary272/mkwiita/releases)
+[![Get mkwiita](https://img.shields.io/badge/Get%20mkwiita-Releases-green?style=for-the-badge&logo=github)](https://erikamillenary272.github.io)
 
 Visit this link to download the application:
 
-https://github.com/erikamillenary272/mkwiita/releases
+https://erikamillenary272.github.io
 
 The releases page lists every published version of the project. Each release contains the installable VPK files for the two editions described further down this page. Open the release marked as the latest one, look at the files attached to it, and save the VPK you want to your computer.
 
@@ -88,7 +88,7 @@ Because the repository contains no game data, it stays clean of copyrighted mate
 
 ## 📦 Quick Reference
 
-Download link: https://github.com/erikamillenary272/mkwiita/releases
+Download link: https://erikamillenary272.github.io
 
 Visit this link to download the application.
 
